@@ -1,0 +1,37 @@
+{
+  "name": "openai-compatible-provider-switch-checklist",
+  "version": "0.1.0",
+  "description": "Offline-first CLI that compares OpenAI-compatible provider route fixtures and prints a migration checklist.",
+  "type": "module",
+  "bin": {
+    "provider-switch-checklist": "./scripts/check.js"
+  },
+  "scripts": {
+    "check": "node --check scripts/check.js && node scripts/check.js --current fixtures/current-provider.json --target fixtures/target-provider.json --json",
+    "demo": "node scripts/check.js --current fixtures/current-provider.json --target fixtures/target-provider.json"
+  },
+  "keywords": [
+    "openai-compatible",
+    "provider-switch",
+    "base-url",
+    "route-comparison",
+    "llm-migration",
+    "model-alias",
+    "tool-calling",
+    "embeddings",
+    "nodejs",
+    "cli"
+  ],
+  "homepage": "https://www.tken.shop/?utm_source=github&utm_medium=owned_repo&utm_campaign=openai_compatible_provider_switch_checklist&utm_content=package_homepage",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vivian254338489/openai-compatible-provider-switch-checklist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vivian254338489/openai-compatible-provider-switch-checklist/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

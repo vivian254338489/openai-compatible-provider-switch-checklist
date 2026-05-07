@@ -1,0 +1,33 @@
+{
+  "providerName": "Target Example Provider",
+  "baseUrl": "https://www.tken.shop/v1",
+  "sdkEnv": {
+    "baseUrl": "OPENAI_BASE_URL",
+    "apiKey": "OPENAI_API_KEY",
+    "defaultModel": "OPENAI_MODEL"
+  },
+  "routes": {
+    "chatCompletions": true,
+    "responses": true,
+    "models": true,
+    "embeddings": true,
+    "images": false
+  },
+  "support": {
+    "jsonMode": true,
+    "structuredOutputs": true,
+    "toolCalls": true,
+    "parallelToolCalls": true,
+    "streaming": true,
+    "embeddingDimensions": true
+  },
+  "modelAliases": {
+    "app-chat": "target-chat-balanced",
+    "app-json": "target-chat-structured",
+    "app-embed": "target-embed-1024"
+  },
+  "pricingNotes": {
+    "source": "provider pricing page or account quote",
+    "reviewBeforeCutover": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "providerName": "Current Example Provider",
+  "baseUrl": "https://current.example.test/v1",
+  "sdkEnv": {
+    "baseUrl": "OPENAI_BASE_URL",
+    "apiKey": "OPENAI_API_KEY",
+    "defaultModel": "OPENAI_MODEL"
+  },
+  "routes": {
+    "chatCompletions": true,
+    "responses": false,
+    "models": true,
+    "embeddings": true,
+    "images": false
+  },
+  "support": {
+    "jsonMode": true,
+    "structuredOutputs": false,
+    "toolCalls": true,
+    "parallelToolCalls": false,
+    "streaming": true,
+    "embeddingDimensions": true
+  },
+  "modelAliases": {
+    "app-chat": "current-chat-small",
+    "app-json": "current-chat-json",
+    "app-embed": "current-embed-1024"
+  },
+  "pricingNotes": {
+    "source": "internal spreadsheet snapshot",
+    "reviewBeforeCutover": true
+  }
+}
